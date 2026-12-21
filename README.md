@@ -62,12 +62,12 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=kudakwashe-ai&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="Kudakwashe's GitHub stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kudakwashe-ai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kudakwashe-ai&theme=tokyonight" alt="Kudakwashe's Contribution Graph" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=kudakwashe-ai&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com?user=kudakwashe-ai&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kudakwashe-ai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ---
