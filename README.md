@@ -5,7 +5,7 @@
 ### Full-Stack Developer • AI & Machine Learning Builder • Creator of [EdCon](https://edconapp.com/)
 
 [![Website](https://img.shields.io/badge/Website-edconapp.com-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://edconapp.com/)
-[![Email](https://img.shields.io/badge/Email-billionkudakwashe%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:billionkudakwashe@gmail.com)
+[![Email](https://img.shields.io/badge/Email-donnellnyapadzauru%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:donnellnyapadzauru@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-kudakwashe--ai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kudakwashe-ai)
 
 </div>
@@ -62,7 +62,7 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kudakwashe-ai&show_icons=true&theme=tokyonight&hide_border=true" alt="Kudakwashe's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kudakwashe-ai&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Kudakwashe's GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kudakwashe-ai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
