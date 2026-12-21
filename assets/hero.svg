@@ -56,13 +56,10 @@
     <rect class="scanLine" x="0" y="0" width="240" height="1.5" fill="url(#obsScan)"/>
 
     <!-- Name -->
-    <text x="48" y="106" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.5">Kudakwashe</text>
+    <text x="48" y="114" fill="#fafafa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.5">Kudakwashe</text>
 
     <!-- Subtitle -->
-    <text x="50" y="142" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="16" font-weight="400" letter-spacing="0.2">Full-Stack Architect · AI &amp; ML Builder · Founder of EdCon</text>
-
-    <!-- Monospace Path Footer -->
-    <text x="50" y="192" fill="#52525b" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="13">~/edconapp.com — offline-first EdTech &amp; intelligent systems</text>
+    <text x="50" y="150" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="16" font-weight="400" letter-spacing="0.2">Full-Stack Architect · AI &amp; ML Builder · Founder of EdCon</text>
 
     <!-- Minimalist Animated HUD Bracket Reticle -->
     <g stroke="#52525b" stroke-width="1.5" stroke-linecap="square">

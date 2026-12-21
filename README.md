@@ -29,15 +29,6 @@
 
 ---
 
-<div align="center">
-
-<!-- Obsidian Terminal Bio -->
-<img src="./assets/terminal.svg" width="100%" alt="Kudakwashe Developer Profile Terminal" />
-
-</div>
-
-<br/>
-
 ### Featured Systems & Projects
 
 <div align="center">
