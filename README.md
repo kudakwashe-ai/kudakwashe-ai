@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Obsidian Hero Banner -->
-<img src="./assets/hero.svg?v=3" width="100%" alt="Kudakwashe — Full-Stack Architect & AI Builder" />
+<img src="./assets/hero.svg?v=4" width="100%" alt="Kudakwashe — Full-Stack Architect & AI Builder" />
 
 <br/>
 
