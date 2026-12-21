@@ -1,27 +1,27 @@
 <div align="center">
 
-<!-- Animated Custom Hero Banner -->
+<!-- Obsidian Hero Banner -->
 <img src="./assets/hero.svg" width="100%" alt="Kudakwashe — Full-Stack Architect & AI Builder" />
 
 <br/>
 
-<!-- Animated Typing Tagline -->
+<!-- Monochrome Typing Tagline -->
 <a href="https://edconapp.com/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Building+EdCon+%E2%80%94+Offline-First+AI+LMS+%26+Campus+Social+Network;Full-Stack+Architect+%E2%80%A2+Node.js+%E2%80%A2+React+%E2%80%A2+MongoDB+%E2%80%A2+Capacitor;AI+%26+ML+Engineer+%E2%80%A2+Gemini+AI+%E2%80%A2+Python+%E2%80%A2+Algorithmic+Systems;Shipping+Real-World+Impact+%E2%80%A2+1%2C500%2B+Contributions+This+Year" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1000&color=E4E4E7&center=true&vCenter=true&width=760&height=34&lines=Building+EdCon+%E2%80%94+Offline-First+AI+LMS+%26+Campus+Social+Network;Full-Stack+Architect+%C2%B7+Node.js+%C2%B7+React+%C2%B7+MongoDB+%C2%B7+Capacitor;AI+%26+ML+Engineer+%C2%B7+Gemini+AI+%C2%B7+Python+%C2%B7+Algorithmic+Systems;1%2C500%2B+Contributions+This+Year+%E2%80%94+Shipping+Real-World+Software" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Action Links -->
+<!-- Obsidian Action Links -->
 <p>
   <a href="https://edconapp.com/">
-    <img src="https://img.shields.io/badge/WEBSITE-edconapp.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=38bdf8&labelColor=090d16" alt="Website" />
+    <img src="https://img.shields.io/badge/WEBSITE-edconapp.com-18181b?style=for-the-badge&logo=googlechrome&logoColor=fafafa&labelColor=09090b" alt="Website" />
   </a>
   <a href="mailto:donnellnyapadzauru@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-donnellnyapadzauru%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=34d399&labelColor=090d16" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-donnellnyapadzauru%40gmail.com-18181b?style=for-the-badge&logo=gmail&logoColor=fafafa&labelColor=09090b" alt="Email" />
   </a>
   <a href="https://github.com/kudakwashe-ai">
-    <img src="https://img.shields.io/badge/GITHUB-%40kudakwashe--ai-0f172a?style=for-the-badge&logo=github&logoColor=818cf8&labelColor=090d16" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-%40kudakwashe--ai-18181b?style=for-the-badge&logo=github&logoColor=fafafa&labelColor=09090b" alt="GitHub" />
   </a>
 </p>
 
@@ -31,14 +31,14 @@
 
 <div align="center">
 
-<!-- Animated Terminal Bio -->
+<!-- Obsidian Terminal Bio -->
 <img src="./assets/terminal.svg" width="100%" alt="Kudakwashe Developer Profile Terminal" />
 
 </div>
 
 <br/>
 
-### ⚡ Featured Systems & Projects
+### Featured Systems & Projects
 
 <div align="center">
   <table>
@@ -70,7 +70,7 @@
 </div>
 
 <details>
-  <summary><b>🔬 Explore More AI, Data Science &amp; Algorithmic Projects</b></summary>
+  <summary><b>Explore More AI, Data Science &amp; Algorithmic Projects</b></summary>
   <br/>
 
   | Repository | Focus | Stack |
@@ -84,7 +84,7 @@
 
 <br/>
 
-### 🛠️ Engineering Stack
+### Engineering Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,py,java,react,vite,nodejs,express,mongodb,firebase&theme=dark&perline=10" alt="Core Languages, Frontend, Backend & Databases" />
@@ -94,22 +94,22 @@
 
 <br/>
 
-### 📊 Live Activity & Contributions
+### Activity & Metrics
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kudakwashe-ai&theme=tokyonight" width="96%" alt="Kudakwashe's Contribution Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kudakwashe-ai&theme=github_dark" width="96%" alt="Kudakwashe's Contribution Graph" />
 </div>
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=kudakwashe-ai&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kudakwashe-ai&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://streak-stats.demolab.com?user=kudakwashe-ai&background=09090b&border=27272a&stroke=27272a&ring=fafafa&fire=fafafa&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=e4e4e7&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kudakwashe-ai&layout=compact&bg_color=09090b&border_color=27272a&title_color=fafafa&text_color=a1a1aa" alt="Top Languages" />
 </div>
 
 <br/>
 
 <div align="center">
 
-<!-- Animated Wave Footer -->
+<!-- Obsidian Animated Wave Footer -->
 <img src="./assets/footer.svg" width="100%" alt="Education should never stop because the internet did." />
 
 </div>

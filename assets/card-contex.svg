@@ -1,44 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170" fill="none">
   <defs>
-    <linearGradient id="c3bg" x1="0" y1="0" x2="420" y2="170" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1321"/>
-      <stop offset="100%" stop-color="#111827"/>
-    </linearGradient>
-    <linearGradient id="c3accent" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#a78bfa"/>
-      <stop offset="100%" stop-color="#f472b6"/>
-    </linearGradient>
+    <pattern id="g3" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#18181b" stroke-width="0.7"/>
+    </pattern>
     <clipPath id="c3clip"><rect width="420" height="170" rx="14"/></clipPath>
   </defs>
   <style>
-    .p3 { animation: pulse3 2.1s ease-in-out infinite; transform-origin: 314px 30px; }
-    @keyframes pulse3 { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.4; transform: scale(1.3); } }
+    .p3 { animation: pulse3 2.5s ease-in-out infinite; transform-origin: 392px 28px; }
+    @keyframes pulse3 { 0%,100% { opacity: 0.9; transform: scale(1); } 50% { opacity: 0.35; transform: scale(1.3); } }
   </style>
   <g clip-path="url(#c3clip)">
-    <rect width="420" height="170" fill="url(#c3bg)"/>
-    <rect width="420" height="3" fill="url(#c3accent)"/>
+    <rect width="420" height="170" fill="#09090b"/>
+    <rect width="420" height="170" fill="url(#g3)"/>
 
-    <!-- Badge -->
-    <rect x="300" y="18" width="100" height="24" rx="12" fill="#0f172a" stroke="#1e293b"/>
-    <circle class="p3" cx="314" cy="30" r="3.5" fill="#c084fc"/>
-    <text x="324" y="34" fill="#c084fc" font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="700">AI ENGINE</text>
+    <text x="22" y="30" fill="#52525b" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">03 // AI ENGINE</text>
+    <circle class="p3" cx="392" cy="28" r="3" fill="#e4e4e7"/>
 
-    <!-- Title -->
-    <text x="22" y="38" fill="#f8fafc" font-family="'Segoe UI', -apple-system, sans-serif" font-size="18" font-weight="700">Contex.ai</text>
+    <text x="22" y="56" fill="#fafafa" font-family="'Segoe UI', -apple-system, sans-serif" font-size="18.5" font-weight="700" letter-spacing="-0.3">Contex.ai</text>
 
-    <!-- Description -->
-    <text x="22" y="68" fill="#94a3b8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">Context-aware AI application delivering smart</text>
-    <text x="22" y="86" fill="#94a3b8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">workflows and intelligent real-time assistance.</text>
+    <text x="22" y="80" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">Context-aware AI application delivering smart</text>
+    <text x="22" y="98" fill="#a1a1aa" font-family="'Segoe UI', -apple-system, sans-serif" font-size="12.5">workflows and intelligent real-time assistance.</text>
 
-    <!-- Tech Pills -->
-    <g font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="600">
-      <rect x="22" y="114" width="84" height="24" rx="6" fill="#1e293b"/><text x="64" y="130" text-anchor="middle" fill="#facc15">JavaScript</text>
-      <rect x="114" y="114" width="76" height="24" rx="6" fill="#1e293b"/><text x="152" y="130" text-anchor="middle" fill="#c084fc">AI / LLM</text>
-      <rect x="198" y="114" width="84" height="24" rx="6" fill="#1e293b"/><text x="240" y="130" text-anchor="middle" fill="#f472b6">Full-Stack</text>
+    <g font-family="'JetBrains Mono', Consolas, monospace" font-size="10" font-weight="500">
+      <rect x="22" y="116" width="80" height="22" rx="5" fill="#111113" stroke="#27272a"/><text x="62" y="130" text-anchor="middle" fill="#d4d4d8">JavaScript</text>
+      <rect x="109" y="116" width="72" height="22" rx="5" fill="#111113" stroke="#27272a"/><text x="145" y="130" text-anchor="middle" fill="#d4d4d8">AI / LLM</text>
+      <rect x="188" y="116" width="80" height="22" rx="5" fill="#111113" stroke="#27272a"/><text x="228" y="130" text-anchor="middle" fill="#d4d4d8">Full-Stack</text>
     </g>
 
-    <!-- Link Hint -->
-    <text x="22" y="156" fill="#c084fc" font-family="'JetBrains Mono', Consolas, monospace" font-size="11">github.com/kudakwashe-ai/contex.ai →</text>
+    <text x="22" y="156" fill="#71717a" font-family="'JetBrains Mono', Consolas, monospace" font-size="11">github.com/kudakwashe-ai/contex.ai →</text>
   </g>
-  <rect x="0.75" y="0.75" width="418.5" height="168.5" rx="13.5" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="418.5" height="168.5" rx="13.5" stroke="#27272a" stroke-width="1.2"/>
 </svg>
