@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="110" viewBox="0 0 860 110" fill="none">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="860" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.16"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="860" height="110" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .waveA { animation: driftA 7s ease-in-out infinite; }
+    .waveB { animation: driftB 10s ease-in-out infinite; }
+    @keyframes driftA {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-40px); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translateX(-30px); }
+      50% { transform: translateX(20px); }
+    }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect width="860" height="110" fill="url(#fbg)"/>
+    <path class="waveA" d="M-60 72 Q 120 38, 300 68 T 660 66 T 980 62 L 980 120 L -60 120 Z" fill="url(#w1)"/>
+    <path class="waveB" d="M-60 84 Q 160 54, 380 80 T 760 74 T 980 78 L 980 120 L -60 120 Z" fill="url(#w2)"/>
+
+    <text x="430" y="48" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="14.5" font-style="italic" font-weight="500">"Education should never stop because the internet did."</text>
+    <text x="430" y="76" text-anchor="middle" fill="#94a3b8" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5">KUDAKWASHE  •  edconapp.com  •  donnellnyapadzauru@gmail.com</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="858.5" height="108.5" rx="13.5" stroke="#1e293b" stroke-width="1.5"/>
+</svg>
